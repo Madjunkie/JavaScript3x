@@ -29,3 +29,9 @@ console.log("Major. Happily you can marry Riya");
     console .log('I dont think you are major, whats your age?');
 }
 console.log('-'.repeat(46)+ 'Test End'+'-'.repeat(50));
+
+
+console.log('==============================================================');
+
+
+if ('') { console.log('yes'); } else { console.log('no'); }
