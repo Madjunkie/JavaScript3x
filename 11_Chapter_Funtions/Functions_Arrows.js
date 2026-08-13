@@ -117,3 +117,74 @@ console.log("Kids who are 140cm or taller:", tallKids);
 // "FOR EACH kid, (arrow points to the job) do this thing."
 // The arrow is just a pointer: "for each kid -> say hello!"
 // ------------------------------------------------------------
+
+// ============================================================
+// COMMON BEGINNER MISTAKES (arrow functions)
+// ============================================================
+// MISTAKE 1: Forgetting the parentheses with ONE parameter.
+//   OK:   kids.forEach(kid => ...)     // one param: parens optional
+//   OK:   kids.forEach((kid) => ...)   // parens always safe
+//   Use parens when you have 0 or 2+ params:
+//   const f = () => 5;  const g = (a, b) => a + b;
+//
+// MISTAKE 2: Expecting `this` to be the same as a normal function.
+//   Arrows do NOT have their own `this` — they use the OUTER one.
+//   In automation (Playwright page.evaluate), this matters a lot.
+//
+// MISTAKE 3: Using { } braces but forgetting `return`.
+//   Wrong:  scores.map((s) => { s * 2 })   // returns undefined!
+//   Right:  scores.map((s) => { return s * 2; })  // or no braces:
+//   Right:  scores.map((s) => s * 2)       // implicit return
+//
+// MISTAKE 4: Confusing arrow (=>) with the greater/equal (>=).
+//   => is the function arrow. >= is "greater than or equal to".
+
+// ============================================================
+// BEST PRACTICES
+// ============================================================
+// - Use arrow functions for short callbacks (forEach/map/filter).
+// - Use a normal function when you need `this` (e.g., object
+//   methods in classes, event handlers that need the element).
+// - One-liner arrows: omit { } and `return` for implicit return.
+// - Always use parens when there are 0 or 2+ parameters.
+// - Keep callbacks readable: don't nest 5 arrows deep.
+
+// ============================================================
+// INTERVIEW QUESTIONS (quick-fire answers)
+// ============================================================
+// Q: Arrow function vs normal function — main differences?
+// A: 1) Arrows have no `this` of their own.
+//    2) Arrows cannot be used as constructors (no `new`).
+//    3) Arrows have implicit return for one-liners.
+//
+// Q: What does map((s) => s * 2) return?
+// A: A NEW array of the same length, each item doubled.
+//
+// Q: When should you NOT use an arrow function?
+// A: Object/class methods that need their own `this`, or
+//    functions that must be called with `new`.
+
+// ============================================================
+// PRACTICE EXERCISES (try them yourself)
+// ============================================================
+// EASY 1:   Write an arrow that returns "Hello, " + name.
+// EASY 2:   Use forEach to print every item of [1,2,3].
+// EASY 3:   Use map to triple [1,2,3] -> [3,6,9].
+// MEDIUM 4: Use filter to keep numbers > 10 from [5,15,25].
+// MEDIUM 5: Rewrite validateStatusCode_Arrow with an implicit
+//           return (remove the { } and `return` where possible).
+// HARD 6:   Chain map + filter on an array of test results.
+
+// ============================================================
+// REAL PROJECT USAGE (how companies use this)
+// ============================================================
+// PLAYWRIGHT:   await page.locator('li').allTextContents().then(
+//                 (texts) => texts.map((t) => t.trim()));
+// CYPRESS:      cy.wrap([1,2,3]).each((num) => ...)
+// SELENIUM:     driver.findElements(...).forEach((el) => ...)
+// NODE.JS:      array processing, event listeners (=> keeps
+//               the outer `this`), promise .then((res) => ...)
+// AUTOMATION:   every map/filter over test data, every
+//   .then() callback, every expect().toSatisfy(() => ...)
+//   — all use arrow functions.
+// ============================================================

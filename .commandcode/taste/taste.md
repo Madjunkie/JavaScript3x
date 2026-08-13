@@ -2,6 +2,7 @@
 
 [cmd]: https://commandcode.ai/
 
-# teaching-style
-- Explain JavaScript concepts with 5th-grade-level examples and simple analogies (e.g., robot helpers, vending machines) when asked to teach in this learning project. Confidence: 0.80
+- The JS_Programs folder is off-limits: the user explicitly said "dont touch js programs folder" — do not modify any files in that folder during project-wide enhancements, and revert any edits already made there. Confidence: 0.9
 
+# teaching-style
+See [teaching-style/taste.md](teaching-style/taste.md)

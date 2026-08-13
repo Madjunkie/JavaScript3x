@@ -145,3 +145,70 @@ function memberDetails() {
 const [age, name] = memberDetails();
 
 console.log(`Age: ${age}, Name: ${name}`); // Output: Age: 35, Name: madhu
+
+// ============================================================
+// COMMON BEGINNER MISTAKES (function types)
+// ============================================================
+// MISTAKE 1: Expecting a "no return" function to give a value.
+//   Wrong:  let x = sayHello();   // x is undefined
+//   Truth:  no return -> undefined. Use return for answers.
+//
+// MISTAKE 2: Forgetting arguments when the function needs them.
+//   Wrong:  addNumbers();   // a and b are undefined -> NaN
+//   Right:  addNumbers(3, 4);
+//
+// MISTAKE 3: Thinking arguments and parameters are the same.
+//   PARAMETERS = the names in the definition: (a, b)
+//   ARGUMENTS  = the values you pass when calling: (3, 4)
+//
+// MISTAKE 4: Only returning ONE value and not knowing how to
+//   return several.  Fix: return an array or object:
+//   return [age, name];   or   return { age, name };
+
+// ============================================================
+// BEST PRACTICES
+// ============================================================
+// - Decide upfront: does this function need input? output?
+// - Prefer TYPE 4 (arguments + return) for pure logic —
+//   it is testable: pass values in, assert on the answer.
+// - Use console.log only for side effects, not as an output.
+// - Destructure array/object returns: const [a, b] = f();
+// - Name functions by their job: addNumbers, getStatus.
+
+// ============================================================
+// INTERVIEW QUESTIONS (quick-fire answers)
+// ============================================================
+// Q: How many types of functions exist in JS?
+// A: 4 combinations: with/without arguments x with/without
+//    return value. (Plus declaration, expression, arrow —
+//    those are WAYS to write them, not types.)
+//
+// Q: What does a function with no return give you?
+// A: undefined.
+//
+// Q: How do you return multiple values?
+// A: Wrap them: return [a, b]  or  return {a, b}, then
+//    destructure on the caller side.
+
+// ============================================================
+// PRACTICE EXERCISES (try them yourself)
+// ============================================================
+// EASY 1:   Write a no-arg no-return function that logs "Hi".
+// EASY 2:   Write a no-arg WITH-return function: giveMePi() -> 3.14.
+// EASY 3:   Write an arg no-return function: printWord(w).
+// MEDIUM 4: Write an arg + return: isEven(n) -> true/false.
+// MEDIUM 5: Return an object {name, age} and destructure it.
+// HARD 6:   Write a function that accepts any number of args
+//           with rest: total(...nums) -> sum.
+
+// ============================================================
+// REAL PROJECT USAGE (how companies use this)
+// ============================================================
+// PLAYWRIGHT:   helpers return locators or booleans
+//   (isVisible(), getStatus()) — TYPE 4 everywhere.
+// CYPRESS:      custom commands return chains to assert on.
+// SELENIUM:     getText() / isDisplayed() return values.
+// NODE.JS:      utility modules export pure functions.
+// AUTOMATION:   test helpers are almost always TYPE 4
+//   (arguments + return) so tests can assert on results.
+// ============================================================

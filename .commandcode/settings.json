@@ -1,0 +1,42 @@
+{
+  "permissions": {
+    "allow": [
+      "Shell(node \"C:\\LearningJavaScript3x\\13_String\\String_Searching.js\")",
+      "Shell(node C:\\LearningJavaScript3x\\10_Chapter_Arrays\\Arrays.Copy.js)",
+      "Shell(node C:\\LearningJavaScript3x\\10_Chapter_Arrays\\Arrays_AccessModify.js)",
+      "Shell(node C:\\LearningJavaScript3x\\10_Chapter_Arrays\\Arrays_AddRemoveElements.js)",
+      "Shell(node C:\\LearningJavaScript3x\\10_Chapter_Arrays\\Arrays_Checking.js)",
+      "Shell(node C:\\LearningJavaScript3x\\10_Chapter_Arrays\\Arrays_Concat.js)",
+      "Shell(node C:\\LearningJavaScript3x\\10_Chapter_Arrays\\Arrays_Creation.js)",
+      "Shell(node C:\\LearningJavaScript3x\\10_Chapter_Arrays\\Arrays_Destructing.js)",
+      "Shell(node C:\\LearningJavaScript3x\\10_Chapter_Arrays\\Arrays_Searching.js)",
+      "Shell(node C:\\LearningJavaScript3x\\10_Chapter_Arrays\\Arrays_Slicing.js)",
+      "Shell(node C:\\LearningJavaScript3x\\10_Chapter_Arrays\\Arrays_Sorting.js)",
+      "Shell(node C:\\LearningJavaScript3x\\10_Chapter_Arrays\\Arrays_Transform.js)",
+      "Shell(node C:\\LearningJavaScript3x\\10_Chapter_Arrays\\Arrays_Using_Iterations.js)",
+      "Shell(node C:\\LearningJavaScript3x\\09_Chapter_Loops\\Loops.js)",
+      "Shell(node C:\\LearningJavaScript3x\\06_Chapter_If_Else\\If_Else_Statements.js)",
+      "Shell(node C:\\LearningJavaScript3x\\07_Chapter_Switch\\Flow_Statement.js)",
+      "Shell(node C:\\LearningJavaScript3x\\09_Chapter_Loops\\ForLoopsVariants.js)",
+      "Shell(node -e \"let i = 0; for (; i < 5; i++) { if (i === 3) break; } console.log(i);\")",
+      "Shell(node C:\\LearningJavaScript3x\\05_Chapter_Operators\\Arthemetic_Operator.js)",
+      "Shell(node C:\\LearningJavaScript3x\\05_Chapter_Operators\\Assignment_Operator.js)",
+      "Shell(node C:\\LearningJavaScript3x\\05_Chapter_Operators\\Comparasion_Operator.js)",
+      "Shell(node C:\\LearningJavaScript3x\\05_Chapter_Operators\\Confusing_Operator.js)",
+      "Shell(node C:\\LearningJavaScript3x\\05_Chapter_Operators\\Increment_Decrement_Operator.js)",
+      "Shell(node C:\\LearningJavaScript3x\\05_Chapter_Operators\\NestedTernary_Operator.js)",
+      "Shell(node C:\\LearningJavaScript3x\\05_Chapter_Operators\\String_Operator.js)",
+      "Shell(node C:\\LearningJavaScript3x\\05_Chapter_Operators\\Template_Operator.js)",
+      "Shell(node C:\\LearningJavaScript3x\\05_Chapter_Operators\\Terniary_Operator.js)",
+      "Shell(node C:\\LearningJavaScript3x\\05_Chapter_Operators\\dataTypes.js)",
+      "Shell(node \"C:\\LearningJavaScript3x\\05_Chapter_Operators\\Increment_Decrement_Operator.js\")",
+      "Shell(node C:\\LearningJavaScript3x\\01_Chapter_JS_Basics\\HelloWorld.js)",
+      "Shell(node C:\\LearningJavaScript3x\\02_Chapter_JS_Concepts\\LetConcept.js)",
+      "Shell(node C:\\LearningJavaScript3x\\03_Chapter_Identifiers\\Identifiers_rules.js)",
+      "Shell(node C:\\LearningJavaScript3x\\04_Chapter_Literal\\literals.js)",
+      "Shell(node 119_Objects.js)"
+    ],
+    "deny": [],
+    "defaultMode": "default"
+  }
+}

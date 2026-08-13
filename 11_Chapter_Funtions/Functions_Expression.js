@@ -93,3 +93,75 @@ let newWay = function () {
 // In a function expression, the function has NO name of its own.
 // The VARIABLE name is how we call it.
 // ------------------------------------------------------------
+
+// ============================================================
+// COMMON BEGINNER MISTAKES (function expressions)
+// ============================================================
+// MISTAKE 1: Calling the expression BEFORE it is defined.
+//   Wrong:  greet();  let greet = function() {};  // TypeError!
+//   Truth:  Function EXPRESSIONS are NOT hoisted (unlike
+//           declarations). Define first, then call.
+//
+// MISTAKE 2: Thinking the function has a name.
+//   let greet = function() {};  // the function is anonymous
+//   greet.name  -> "greet" (JS infers it from the variable,
+//   but the function itself has no declared name).
+//
+// MISTAKE 3: Using let twice for the same variable.
+//   Wrong:  let greet = function(){};  let greet = ...;  // error
+//   Right:  let greet = function(){};  greet = ...;      // reuse
+//
+// MISTAKE 4: Forgetting to call it (missing parentheses).
+//   Wrong:  sayName;      // nothing happens
+//   Right:  sayName("Mia");
+
+// ============================================================
+// BEST PRACTICES
+// ============================================================
+// - Use function expressions when the function is a value you
+//   pass around (callbacks, event handlers).
+// - Prefer const for expressions you never reassign.
+// - In automation: assign page-action functions to variables
+//   and pass them into retry/wait helpers.
+// - Declare expressions BEFORE using them (no hoisting).
+
+// ============================================================
+// INTERVIEW QUESTIONS (quick-fire answers)
+// ============================================================
+// Q: Function declaration vs function expression?
+// A: Declaration = function name() {} (hoisted, can call early).
+//    Expression  = let name = function() {} (NOT hoisted,
+//    must be defined before calling).
+//
+// Q: What is an anonymous function?
+// A: A function with no name of its own, stored in a variable
+//    or passed directly as a callback.
+//
+// Q: Can you name a function expression? Why would you?
+// A: Yes: let f = function myName() {};  — the name is only
+//    visible inside the function (useful for recursion/debugging).
+
+// ============================================================
+// PRACTICE EXERCISES (try them yourself)
+// ============================================================
+// EASY 1:   Write a function expression that logs "Hi".
+// EASY 2:   Write one with a parameter (name) and log it.
+// EASY 3:   Write one that returns the length of a word.
+// MEDIUM 4: Pass a function expression as a callback to
+//           setTimeout(() => ..., 1000).
+// MEDIUM 5: Convert the add arrow example into a normal
+//           function expression.
+// HARD 6:   Build a retry helper: it takes a function
+//           expression and calls it up to 3 times.
+
+// ============================================================
+// REAL PROJECT USAGE (how companies use this)
+// ============================================================
+// PLAYWRIGHT:   page.waitForFunction(() => ...) — expression.
+// CYPRESS:      cy.then(() => ...) callbacks.
+// SELENIUM:     ExpectedConditions with function expressions.
+// NODE.JS:      EventEmitter listeners, Express middleware
+//   (app.use(function(req, res, next) {...})).
+// AUTOMATION:   test hooks and callbacks everywhere —
+//   afterEach(function() { ... }) style patterns.
+// ============================================================
