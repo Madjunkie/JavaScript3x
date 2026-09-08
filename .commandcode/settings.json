@@ -34,7 +34,10 @@
       "Shell(node C:\\LearningJavaScript3x\\02_Chapter_JS_Concepts\\LetConcept.js)",
       "Shell(node C:\\LearningJavaScript3x\\03_Chapter_Identifiers\\Identifiers_rules.js)",
       "Shell(node C:\\LearningJavaScript3x\\04_Chapter_Literal\\literals.js)",
-      "Shell(node 119_Objects.js)"
+      "Shell(node 119_Objects.js)",
+      "Shell(node 17_Chapter_Promise/136_Promise.js)",
+      "Shell(if:*)",
+      "Shell(npx --yes tsc --noEmit --ignoreConfig --target esnext --module nodenext --moduleResolution nodenext --strict --noUncheckedIndexedAccess --exactOptionalPropertyTypes 27_Typescript_ENUM/205_ENUM.ts 27_Typescript_ENUM/206_ENUM.ts 27_Typescript_ENUM/207_REAL_Enum.ts 27_Typescript_ENUM/208_REAL_Browser_PW.ts 27_Typescript_ENUM/209_API_REAL.ts 28_Typescript_Generic/210_Generic.ts 28_Typescript_Generic/211_Generic_Class.ts 28_Typescript_Generic/212_API_Response.ts 29_Typescript_PRIVATE_PUBLIC_PROTECTED/213_PPP.ts 29_Typescript_PRIVATE_PUBLIC_PROTECTED/214_PageObjectModel.ts 29_Typescript_PRIVATE_PUBLIC_PROTECTED/215_Redaonly.ts 31_Typescript_Abstract_Class/216_Abstract.ts)"
     ],
     "deny": [],
     "defaultMode": "default"

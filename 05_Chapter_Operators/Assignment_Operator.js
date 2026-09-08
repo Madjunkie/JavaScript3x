@@ -28,12 +28,12 @@ console.log("**=:", a); // 8
 //  Assignment Operators
 
 let x = 10;
-x = "PrrammodDutta";
+x = "Madhu"; // x is now a string
 console.log(x);
 
 
 let x1 = 10;
-x1 += 5; //  x1 = x1 -5;
+x1 += 5; //  x1 = x1 + 5;
 console.log(x1);
 x1 -= 3; // x1 = x1-3;
 console.log(x1);
